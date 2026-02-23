@@ -1,14 +1,14 @@
 {
   "configuration": {
     "$schema": "http://json-schema.org/draft-07/schema#",
-    "title": "Nano Test",
+    "title": "Nanocorp",
     "type": "object",
     "properties": {},
     "required": []
   },
-  "description": "Test module for Nano",
-  "name": "Nano Test",
-  "slug": "nano-test",
+  "description": "Nanocorp Sekoia Integration",
+  "name": "Nanocorp",
+  "slug": "nanocorp",
   "categories": [],
   "uuid": "87ef1732-4145-4b6d-98e8-1ba5ef448b37",
   "version": "0.1.0"
